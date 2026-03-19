@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0f0f0f;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+/* Header & Profile */
+header {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), 
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.glass-container {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid #e1306c; /* Instagram theme color */
+    margin-bottom: 15px;
+    transition: transform 0.4s;
+}
+
+.profile-img:hover { transform: scale(1.1); }
+
+/* Buttons & Socials */
+.social-links { margin: 20px 0; }
+.social-links a {
+    font-size: 24px;
+    color: #fff;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+.social-links a:hover { color: #0077b5; transform: translateY(-5px); }
+
+.btn-download {
+    background: linear-gradient(45deg, #e1306c, #f77737);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* Projects Grid with Background Images */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    height: 250px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Using Unsplash high-quality images for backgrounds */
+.calc-bg { background-image: url('calculator.jpg'); }
+.landing-bg { background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80'); }
+
+.overlay {
+    background: rgba(0, 0, 0, 0.7);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.project-card:hover .overlay { opacity: 1; }
+
+/* Footer */
+footer {
+    background: #050505;
+    padding: 50px 20px;
+    text-align: center;
+    border-top: 1px solid #222;
+}
+
+.contact-info p {
+    margin: 10px 0;
+    color: #bbb;
+}
+
+.contact-info i {
+    color: #e1306c;
+    margin-right: 10px;
+}
